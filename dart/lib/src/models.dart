@@ -93,6 +93,7 @@ class AgecalculatorDataAgeBreakdown {
   num? hours;
   num? minutes;
   num? seconds;
+  AgecalculatorDataAgeBreakdownExact? exact;
 
   AgecalculatorDataAgeBreakdown({
     this.years,
@@ -102,6 +103,7 @@ class AgecalculatorDataAgeBreakdown {
     this.hours,
     this.minutes,
     this.seconds,
+    this.exact,
   });
 
   factory AgecalculatorDataAgeBreakdown.fromJson(Map<String, dynamic> json) => AgecalculatorDataAgeBreakdown(
@@ -112,6 +114,28 @@ class AgecalculatorDataAgeBreakdown {
       hours: json['hours'],
       minutes: json['minutes'],
       seconds: json['seconds'],
+      exact: json['exact'] != null ? AgecalculatorDataAgeBreakdownExact.fromJson(json['exact']) : null,
+    );
+}
+
+class AgecalculatorDataAgeBreakdownExact {
+  num? years;
+  num? months;
+  num? days;
+  String? text;
+
+  AgecalculatorDataAgeBreakdownExact({
+    this.years,
+    this.months,
+    this.days,
+    this.text,
+  });
+
+  factory AgecalculatorDataAgeBreakdownExact.fromJson(Map<String, dynamic> json) => AgecalculatorDataAgeBreakdownExact(
+      years: json['years'],
+      months: json['months'],
+      days: json['days'],
+      text: json['text'],
     );
 }
 
