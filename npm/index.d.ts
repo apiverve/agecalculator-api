@@ -42,6 +42,14 @@ declare module '@apiverve/agecalculator' {
       hours:   number | null;
       minutes: number | null;
       seconds: number | null;
+      exact?:  Exact;
+  }
+  
+  interface Exact {
+      years:  number | null;
+      months: number | null;
+      days:   number | null;
+      text:   null | string;
   }
   
   interface AgeWords {
