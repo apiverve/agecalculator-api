@@ -76,6 +76,24 @@ namespace APIVerve.API.AgeCalculator
 
         [JsonProperty("seconds")]
         public long? Seconds { get; set; }
+
+        [JsonProperty("exact", NullValueHandling = NullValueHandling.Ignore)]
+        public Exact Exact { get; set; }
+    }
+
+    public partial class Exact
+    {
+        [JsonProperty("years")]
+        public long? Years { get; set; }
+
+        [JsonProperty("months")]
+        public long? Months { get; set; }
+
+        [JsonProperty("days")]
+        public long? Days { get; set; }
+
+        [JsonProperty("text")]
+        public string Text { get; set; }
     }
 
     public partial class AgeWords

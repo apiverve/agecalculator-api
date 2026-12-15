@@ -377,34 +377,40 @@ using (var apiClient = new AgeCalculatorAPIClient("[YOUR_API_KEY]"))
   "data": {
     "dob": "1990-01-01",
     "age_breakdown": {
-      "years": 35,
-      "months": 431,
-      "weeks": 1876,
-      "days": 13133,
-      "hours": 315208,
-      "minutes": 18912499,
-      "seconds": 1134749976
+      "years": 36,
+      "months": 443,
+      "weeks": 1927,
+      "days": 13491,
+      "hours": 323798,
+      "minutes": 19427930,
+      "seconds": 1165675811,
+      "exact": {
+        "years": 36,
+        "months": 11,
+        "days": 8,
+        "text": "36 years, 11 months, 8 days"
+      }
     },
     "age_words": {
-      "years": "thirty-five",
-      "ordinal": "thirty-fifth",
-      "full": "thirty-five years old",
+      "years": "thirty-six",
+      "ordinal": "thirty-sixth",
+      "full": "thirty-six years old",
       "locale": "en-US"
     },
     "timezone": "America/Chicago",
     "locale": "en-US",
     "next_birthday": {
       "months": 0,
-      "weeks": 2,
-      "days": 15,
-      "hours": 367,
-      "minutes": 22060,
-      "seconds": 1323623
+      "weeks": 3,
+      "days": 22,
+      "hours": 537,
+      "minutes": 32229,
+      "seconds": 1933788
     },
     "insights": {
       "generation": "Millennial",
       "zodiacSign": "Capricorn",
-      "chineseZodiac": "Horse",
+      "chineseZodiac": "Snake",
       "birthstone": "Garnet",
       "dayOfWeekBorn": "Monday",
       "isLeapYearBirth": false,
